@@ -1,20 +1,71 @@
+<div align="center">
+
 # Developer Portfolio
 
-Portfólio pessoal responsivo, bilíngue (PT/EN), com catálogo filtrável e identidade visual escura. / Responsive bilingual personal portfolio with project filtering.
+**Full Stack · Software Development · Cloud & Automation**
 
-## Executar / Run
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Visit_Portfolio-0284c7?style=for-the-badge)](https://guedszx-ux.github.io/developer-portfolio/)
+[![GitHub](https://img.shields.io/badge/GitHub-guedszx--ux-181717?style=for-the-badge&logo=github)](https://github.com/guedszx-ux)
 
-Abra `index.html` no navegador ou execute `python -m http.server 8000` e acesse http://localhost:8000. No dependencies or build required.
+![HTML5](https://img.shields.io/badge/HTML5-181717?logo=html5)
+![CSS3](https://img.shields.io/badge/CSS3-181717?logo=css)
+![JavaScript](https://img.shields.io/badge/JavaScript-181717?logo=javascript)
 
-## Publicação / Deploy
+</div>
 
-Crie um repositório público `developer-portfolio`, envie os arquivos mantendo a estrutura e, em Settings → Pages, selecione Deploy from a branch → main → / (root). O endereço padrão será `https://guedszx-ux.github.io/developer-portfolio/` após publicação.
+## Sobre o projeto
+
+Portfólio pessoal desenvolvido para apresentar minha trajetória, competências e projetos de tecnologia. Interface escura, responsiva e bilíngue.
+
+**[Acessar portfólio online](https://guedszx-ux.github.io/developer-portfolio/)**
+
+## Funcionalidades
+
+- Layout responsivo para desktop e mobile.
+- Alternância entre português e inglês.
+- Catálogo de projetos com filtros interativos.
+- Apresentação profissional e competências técnicas.
+- Integração com GitHub.
+- Identificação transparente de projetos planejados.
+
+## Tecnologias
+
+HTML5, CSS3 e JavaScript puro, sem dependências de build. Hospedagem estática com GitHub Pages.
+
+## Executar localmente
+
+```bash
+git clone https://github.com/guedszx-ux/developer-portfolio.git
+cd developer-portfolio
+python -m http.server 8000
+```
+
+Acesse http://localhost:8000 ou abra `index.html` diretamente no navegador.
 
 ## Estrutura
 
-- `index.html`: conteúdo e semântica
-- `style.css`: layout responsivo
-- `app.js`: tradução, filtros e ano
-- `assets/profile.webp`: retrato pessoal editado; revise antes da publicação.
+```text
+developer-portfolio/
+├── index.html
+├── style.css
+├── app.js
+├── assets/
+│   └── profile.webp
+└── README.md
+```
 
-Projetos planejados são explicitamente identificados. Nenhum backend comercial ou credencial está incluído. O link de LinkedIn não foi inserido porque ainda não foi fornecido. Revise o conteúdo e a licença antes de publicar.
+## Publicação
+
+GitHub Pages configurado para publicar a branch `main`, na pasta raiz.
+
+## About
+
+A responsive bilingual personal portfolio showcasing software development projects, technical interests and professional information. Built with HTML, CSS and vanilla JavaScript, featuring interactive project filtering and no build step.
+
+## Autor / Author
+
+[guedszx-ux](https://github.com/guedszx-ux)
+
+---
+
+<div align="center">Sempre aprendendo. Sempre construindo. / Always learning. Always building.</div>
